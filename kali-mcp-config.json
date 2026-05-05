@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "pentest": {
+      "command": "python3",
+      "args": ["/root/pentest-mcp/server.py"],
+      "cwd": "/root/pentest-mcp",
+      "env": {
+        "ASSESSOR": "Penetration Testing Team",
+        "ORG": "Hope International"
+      }
+    }
+  }
+}
